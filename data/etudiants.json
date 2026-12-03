@@ -1,0 +1,13 @@
+[
+ { "prenom": "Ines", "nom": "Mansour", "email": "ines.m@mail.tn", "age": 20, "ville":
+"Monastir","niveau": "Ingénieur 1", "competences": ["HTML", "CSS"], "inscrit": true },
+ { "prenom": "Omar", "nom": "Jaziri", "email": "omar.j@mail.tn", "age": 24, "ville": "Tunis",
+ "niveau": "Ingénieur 3", "competences": ["Java", "Spring Boot", "Docker"], "inscrit": true
+},
+ { "prenom": "Rania", "nom": "Hamdi", "email": "rania.h@mail.tn", "age": 22, "ville": "Sousse",
+ "niveau": "Ingénieur 2", "competences": ["Python"], "inscrit": true },
+ { "prenom": "Mehdi", "nom": "Ayari", "email": "mehdi.a@mail.tn", "age": 25, "ville": "Nabeul",
+ "niveau": "Ingénieur 3", "competences": ["SQL", "Power BI"], "inscrit": false },
+ { "prenom": "Lina", "nom": "Chaabane", "email": "lina.c@mail.tn", "age": 21, "ville": "Tunis",
+ "niveau": "Ingénieur 1", "competences": ["Python", "Java"], "inscrit": true }
+]

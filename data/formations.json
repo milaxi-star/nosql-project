@@ -1,0 +1,14 @@
+[
+ { "_id": "F01", "titre": "MongoDB pour débutants", "categorie": "Bases de données",
+ "duree": 20, "prix": 250, "niveau": "Débutant", "tags": ["NoSQL", "Document"] },
+ { "_id": "F02", "titre": "Redis en pratique", "categorie": "Bases de données",
+ "duree": 12, "prix": 180, "niveau": "Intermédiaire", "tags": ["NoSQL", "Cache"] },
+ { "_id": "F03", "titre": "Spring Boot", "categorie": "Développement",
+ "duree": 30, "prix": 400, "niveau": "Intermédiaire", "tags": ["Java", "API"] },
+ { "_id": "F04", "titre": "Docker", "categorie": "DevOps",
+ "duree": 15, "prix": 220, "niveau": "Débutant", "tags": ["Conteneurs"] },
+ { "_id": "F05", "titre": "Python pour la data", "categorie": "Data",
+ "duree": 25, "prix": 300, "niveau": "Débutant", "tags": ["Python", "Data"] },
+ { "_id": "F06", "titre": "Kubernetes", "categorie": "DevOps",
+ "duree": 24, "prix": 450, "niveau": "Avancé", "tags": ["Conteneurs", "Cloud"] }
+]
